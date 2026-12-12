@@ -1,4 +1,5 @@
 {
+  "home": "Početna",
   "hero": {
     "greeting": "Zdravo, ja sam",
     "welcome": "Dobrodošli u moj svet!",
@@ -58,6 +59,8 @@
   "social_media": {
     "title_1": "DRUŠTVENE MREŽE",
     "title_1_2": "& MARKETING",
+    "follow_1": "Pratite ih",
+    "follow_2": "na društvenim mrežama",
     "text_1": "Društvene mreže su moj kreativni prostor gde se komunikacija sa ljudima pretvara u zajednicu, a brendovi oživljavaju kroz strategiju i vizuale. Svakom objavom težim da ispričam autentičnu priču koja ne samo da privlači pažnju, već povezuje pravu publiku sa vašim brendom na dubljem nivou.",
     "title_2": "HAJDE DA ISTRAŽIMO MOJ NAČIN RADA",
     "research": "ISTRAŽIVANJE",
@@ -78,6 +81,7 @@
     "more": "...i mnogi drugi..."
   },
   "graphic_design": {
+    "business_card": "VIZIT KARTE",
     "title": "GRAFIČKI DIZAJN",
     "text": "Grafički dizajn je osnova mog rada, a svaka kreacija reflektuje jedinstvenost brenda ili osobe sa kojom radim. Bilo da ste nova firma koja želi da izgradi vizuelni identitet ili već postojeći biznis koji traži osveženje dizajna, nudim širok spektar usluga prilagođenih vašim potrebama.",
     "logo": "LOGO",
