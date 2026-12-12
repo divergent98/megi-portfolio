@@ -1,4 +1,5 @@
 {
+  "home": "Home",
   "hero": {
     "greeting": "Hi there, I’m",
     "welcome": "Welcome to my world!",
@@ -58,6 +59,8 @@
   "social_media": {
     "title_1": "SOCIAL MEDIA",
     "title_1_2": "& MARKETING",
+    "follow_1": "Follow them",
+    "follow_2": "on social media",
     "text_1": "Social media is my creative space where communication with people transforms into a community, and brands come to life through strategy and visuals. With every post, I strive to tell an authentic story that not only grabs attention but also connects the right audience with your brand on a deeper level.",
     "title_2": "LET’S HAVE A LOOK ON MY WORKING PROCESS",
     "research": "RESEARCH",
@@ -77,6 +80,7 @@
     "more": "...and many more..."
   },
   "graphic_design": {
+    "business_card": "BUSINESS CARDS",
     "title": "GRAPHIC DESIGN",
     "text": "Graphic design is the foundation of my work, and each creation reflects uniqueness of the brand or individual I collaborate with. Whether you’re a new company looking to build a visual identity or an established business seeking a design refresh, I offer a wide range of services tailored to your needs.",
     "logo": "LOGO",
